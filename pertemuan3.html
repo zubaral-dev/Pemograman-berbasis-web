@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Zubaral</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- My CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Zubaral</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+              data-bs-target="#navbarNav" aria-controls="navbarNav" 
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact Me</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container text-center">
+      <h1>Hello, I'm Zubaral</h1>
+      <p class="lead">Mahasiswa & Calon Pengusaha Muda</p>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container text-center">
+      <h2>About Me</h2>
+      <p>Saya adalah mahasiswa D3 Manajemen Informatika di Universitas Syiah Kuala. 
+      Saya memiliki impian menjadi pengusaha muda yang sukses. Saya juga hobi bermain catur 
+      dan sedang belajar desain grafis serta pemrograman web.</p>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="section bg-light" id="portfolio">
+    <div class="container text-center">
+      <h2>Portfolio</h2>
+      <div class="row">
+        <div class="col-md-4 mb-3">
+          <div class="card shadow">
+            <div class="card-body">
+              <h5>Project 1</h5>
+              <p>Desain aplikasi penjualan motor dengan Figma.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card shadow">
+            <div class="card-body">
+              <h5>Project 2</h5>
+              <p>Konfigurasi jaringan komputer dengan Cisco Packet Tracer.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4 mb-3">
+          <div class="card shadow">
+            <div class="card-body">
+              <h5>Project 3</h5>
+              <p>Website pribadi dengan HTML, CSS, dan Bootstrap.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section" id="contact">
+    <div class="container text-center">
+      <h2>Contact Me</h2>
+      <form class="mx-auto" style="max-width: 500px;">
+        <div class="mb-3">
+          <label for="name" class="form-label">Nama</label>
+          <input type="text" class="form-control" id="name" placeholder="Masukkan nama anda">
+        </div>
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <input type="email" class="form-control" id="email" placeholder="Masukkan email anda">
+        </div>
+        <div class="mb-3">
+          <label for="message" class="form-label">Pesan</label>
+          <textarea class="form-control" id="message" rows="4" placeholder="Tulis pesan anda"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary w-100">Kirim</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Zubaral. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
